@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitlis Portalı | Tarihin ve Doğanın Kalbi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fcfcfc;
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            transition: all 0.5s;
+        }
+
+        .navbar-brand {
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4)), url('nemrut.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .stats-box {
+            background: #0d6efd;
+            color: white;
+            padding: 50px 0;
+            margin-top: -50px;
+            border-radius: 15px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .card {
+            transition: 0.4s;
+            border: none;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+        .card img {
+            transition: 0.5s;
+        }
+
+        .card:hover img {
+            transform: scale(1.1);
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .title-line {
+            width: 80px;
+            height: 4px;
+            background: #0d6efd;
+            margin: 20px auto;
+        }
+
+        .contact-box {
+            background: #fff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow shadow-lg">
+        <div class="container">
+            <a class="navbar-brand fw-extrabold" href="#">BİTLİS <span class="text-primary">13</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto fw-bold text-uppercase" style="font-size: 0.9rem;">
+                    <li class="nav-item"><a class="nav-link px-3" href="#ana-sayfa">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#tarihce">Tarihçe</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#kesfet">Gezilecek Yerler</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#lezzet">Gastronomi</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#bilgi">Sıkça Sorulanlar</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-primary rounded-pill px-4" href="#iletisim">Bize
+                            Yazın</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section" id="ana-sayfa">
+        <div class="container">
+            <span class="badge bg-primary px-3 py-2 mb-3 rounded-pill">DOĞU ANADOLU'NUN İNCİSİ</span>
+            <h1 class="display-1 fw-bold mb-4">Geleceğin Mirası, <br> Geçmişin Işığı</h1>
+            <p class="lead mb-5 px-lg-5">Bitlis, binlerce yıllık medeniyetin izlerini taşıyan, Nemrut'un zirvesinden Van
+                Gölü'ne selam duran eşsiz bir şehirdir.</p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                <a href="#kesfet" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold">Şehri Keşfet</a>
+                <a href="#tarihce" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill fw-bold">Tarihçe</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="stats-box shadow">
+            <div class="row text-center">
+                <div class="col-md-3 border-end">
+                    <h3>13</h3>
+                    <p class="mb-0">Plaka Kodu</p>
+                </div>
+                <div class="col-md-3 border-end">
+                    <h3>2.247m</h3>
+                    <p class="mb-0">Nemrut Rakımı</p>
+                </div>
+                <div class="col-md-3 border-end">
+                    <h3>8.169</h3>
+                    <p class="mb-0">Ahlat Mezar Taşı</p>
+                </div>
+                <div class="col-md-3">
+                    <h3>1.514</h3>
+                    <p class="mb-0">Kuruluş Yılı (Osmanlı)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="tarihce" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold">Binlerce Yıllık Bir Hikaye</h2>
+                    <div class="title-line ms-0"></div>
+                    <p class="text-muted lead">Bitlis, tarih boyunca Urartulardan Selçuklulara, Osmanlıdan günümüze
+                        kadar stratejik bir geçiş noktası olmuştur. "Vadi" şehri olarak bilinen Bitlis, mimarisiyle taşa
+                        ruh veren ustaların memleketidir.</p>
+                    <p class="text-muted">Dar sokakları, taş evleri ve göğe yükselen minareleriyle Bitlis,
+                        ziyaretçilerini bir zaman yolculuğuna çıkarır.</p>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="row g-2">
+                        <div class="col-6"><img src="bitliskalesi.jpg" class="img-fluid rounded" alt="Kale"></div>
+                        <div class="col-6"><img src="serefiyecami.jpg" class="img-fluid rounded" alt="Mezar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kesfet" class="section-padding bg-light">
+        <div class="container text-center">
+            <h2 class="display-5 fw-bold">Gezilecek En Güzel Noktalar</h2>
+            <div class="title-line"></div>
+            <div class="row g-4 mt-4 text-start">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="nemrut.jpg" class="card-img-top" alt="Nemrut">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Nemrut Kalderası</h5>
+                            <p class="small">Avrupa'nın en büyük, dünyanın ikinci büyük krater gölüdür.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="ahlatselçuklumeydanı.jpg" class="card-img-top" alt="Ahlat">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Ahlat Selçuklu Meydanı</h5>
+                            <p class="small">Ortaçağ Türk mimarisinin dünyadaki en görkemli örnekleridir.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="tuğrulbeycami.jpg" class="card-img-top" alt="Ulu Cami">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Adilcevaz Tuğrul Bey Camii</h5>
+                            <h6 class="text-primary small">Van Gölü kıyısında, 16. yüzyıldan günümüze ulaşan Osmanlı
+                                mirası.</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bilgi" class="section-padding bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 mx-auto text-center">
+                    <section id="lezzet" class="section-padding bg-light">
+                        <div class="container">
+                            <div class="text-center mb-5">
+                                <h2 class="display-5 fw-bold">Bitlis Mutfağı</h2>
+                                <p class="text-muted">Yüzyıllık tariflerin modern sunumla buluştuğu lezzetler.</p>
+                                <div class="title-line"></div>
+                            </div>
+
+                            <div class="row g-4">
+                                <div class="col-lg-4 col-md-6">
+                                    <div class="card h-100 border-0 shadow-sm">
+                                        <div class="position-relative">
+                                            <img src="Buryan.jpg" class="card-img-top"
+                                                style="height: 250px; object-fit: cover;" alt="Büryan">
+                                            <span
+                                                class="position-absolute top-0 end-0 bg-primary text-white px-3 py-1 m-3 rounded-pill small">Meşhur</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h5 class="fw-bold mb-2">Bitlis Büryanı</h5>
+                                            <p class="text-muted small">Kuyu içinde, buharda pişen kuzu etinin en saf
+                                                hali. Bitlis'in sabah lezzetidir.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-6">
+                                    <div class="card h-100 border-0 shadow-sm">
+                                        <div class="position-relative">
+                                            <img src="avsorcorbası.jpg" class="card-img-top"
+                                                style="height: 250px; object-fit: cover;" alt="Avşor">
+                                            <span
+                                                class="position-absolute top-0 end-0 bg-info text-white px-3 py-1 m-3 rounded-pill small">Yöresel</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h5 class="fw-bold mb-2">Avşor Çorbası</h5>
+                                            <p class="text-muted small">Büryanın suyu ve sebzelerle hazırlanan, hem
+                                                doyurucu hem de çok şifalı bir çorba.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-12">
+                                    <div class="card h-100 border-0 shadow-sm">
+                                        <div class="position-relative">
+                                            <img src="mutkibali.jpg" class="card-img-top"
+                                                style="height: 250px; object-fit: cover;" alt="Mutki Balı">
+                                            <span
+                                                class="position-absolute top-0 end-0 bg-warning text-dark px-3 py-1 m-3 rounded-pill small">Doğal</span>
+                                        </div>
+                                        <div class="card-body">
+                                            <h5 class="fw-bold mb-2">Mutki Balı</h5>
+                                            <p class="text-muted small">Dünyaca ünlü, yüksek yaylaların binbir çiçekli
+                                                bitkilerinden süzülen gerçek bal.</p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row mt-5 align-items-center bg-white rounded-4 shadow-sm g-0 overflow-hidden">
+                                <div class="col-lg-5">
+                                    <img src="adilcevazcevizi.jpg" class="img-fluid h-100"
+                                        style="object-fit: cover; min-height: 300px;" alt="Bitlis Cevizi">
+                                </div>
+                                <div class="col-lg-7 p-5">
+                                    <span class="text-primary fw-bold text-uppercase small">Dünya Markası</span>
+                                    <h2 class="fw-bold mt-2">Adilcevaz Cevizi</h2>
+                                    <p class="text-muted lead">Bitlis'in Adilcevaz ilçesinde yetişen bu cevizler, ince
+                                        kabuğu ve yüksek yağ oranıyla dünyanın en kaliteli cevizleri arasında
+                                        gösterilir.</p>
+                                    <div class="row mt-4">
+                                        <div class="col-6">
+                                            <h6 class="fw-bold"><i class="bi bi-check-circle-fill text-success"></i>
+                                                İnce Kabuk</h6>
+                                            <p class="small text-muted">Elle kolayca kırılabilir.</p>
+                                        </div>
+                                        <div class="col-6">
+                                            <h6 class="fw-bold"><i class="bi bi-check-circle-fill text-success"></i>
+                                                Yüksek Besin</h6>
+                                            <p class="small text-muted">Protein ve omega-3 deposudur.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-5 p-4 bg-white rounded-3 shadow-sm border-start border-primary border-4">
+                                <p class="mb-0 italic text-muted">
+                                    <strong>Gurme Notu:</strong> Bitlis'te Büryan yemek istiyorsanız, uykunuzdan feragat
+                                    etmelisiniz. En taze hali sabah 05:00 ile 08:00 saatleri arasındadır!
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                    <h2 class="fw-bold">Sıkça Sorulan Sorular</h2>
+                    <div class="title-line mb-5"></div>
+                    <div class="accordion" id="bitlisAccordion">
+                        <div class="accordion-item text-start">
+                            <h2 class="accordion-header"><button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#soru1">Bitlis'e ne zaman
+                                    gidilmeli?</button></h2>
+                            <div id="soru1" class="accordion-collapse collapse show" data-bs-parent="#bitlisAccordion">
+                                <div class="accordion-body">Doğa gezileri için Mayıs-Eylül ayları, kış turizmi için ise
+                                    Ocak-Şubat ayları en ideal dönemdir.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item text-start">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#soru2">Büryan nerede yenir?</button></h2>
+                            <div id="soru2" class="accordion-collapse collapse" data-bs-parent="#bitlisAccordion">
+                                <div class="accordion-body">Bitlis merkezdeki tarihi Büryancılar çarşısında, sabahın ilk
+                                    ışıklarıyla taze pişen kebapları yiyebilirsiniz.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="iletisim" class="section-padding bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <h2 class="fw-bold">Hadi Konuşalım!</h2>
+                    <p class="text-muted">Şehir hakkında daha fazla bilgi almak veya projelerimiz için bize ulaşın.</p>
+                    <div class="d-flex align-items-center mt-4">
+                        <div class="bg-primary text-white p-3 rounded-circle me-3">📍</div>
+                        <div>
+                            <h6 class="mb-0">Konum:</h6>
+                            <p class="mb-0 small">Merkez, Bitlis / Türkiye</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-box">
+                        <form id="iletisimFormu" action="#">
+                            <div class="row">
+                                <div class="col-md-6 mb-3"><input type="text" class="form-control py-3"
+                                        placeholder="Adınız"></div>
+                                <div class="col-md-6 mb-3"><input type="email" class="form-control py-3"
+                                        placeholder="E-Posta"></div>
+                            </div>
+                            <div class="mb-3"><textarea class="form-control" rows="5"
+                                    placeholder="Mesajınız..."></textarea></div>
+                            <button type="button" id="btnGonder"
+                                class="btn btn-primary w-100 py-3 fw-bold rounded-pill shadow">GÖNDER</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container text-center">
+            <h3 class="fw-bold mb-4">Bitlis Tanıtım</h3>
+            <p class="px-lg-5 text-secondary">Bu proje, 11. Sınıf Web Programlama dersi kapsamında Bootstrap 5
+                kütüphanesi kullanılarak Esmanur Keleş tarafından tasarlanmıştır.</p>
+            <hr class="bg-secondary mt-5">
+            <p class="small text-secondary mb-0">© 2026 Tüm Hakları Saklıdır. | Tuzla Borsa İstanbul MTAL</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.getElementById('btnGonder').addEventListener('click', function () {
+            alert('Mesajınız başarıyla iletildi!');
+            document.getElementById('iletisimFormu').reset();
+        });
+    </script>
+</body>
+</html>
